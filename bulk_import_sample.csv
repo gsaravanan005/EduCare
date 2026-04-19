@@ -1,0 +1,3 @@
+name,email,role,password,department,hostel_block,parent_email
+Vishal R,vishal.2024@educare.com,hostelstudent,vishal123,Computer Science,B,raja@gmail.com
+Tamil,tamil.2025@educare.com,hostelstudent,tamil123,Electronics,A,selvam@gmail.com
